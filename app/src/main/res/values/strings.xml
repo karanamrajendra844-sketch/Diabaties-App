@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Diabetes Screen</string>
+    <string name="app_full_title">Diabetes Risk Screening Assistant</string>
+    <string name="medical_disclaimer_short">Educational &amp; preliminary screening only. Not a medical diagnosis.</string>
+    <string name="medical_disclaimer_full">This application is for educational and preliminary screening purposes only. It does not diagnose diabetes or replace evaluation by a qualified healthcare professional.</string>
+    <string name="ai_placeholder_notice">AI narrative insights are currently showing educational sample previews because Firebase AI Logic is not enabled. Your screening score above is computed by our calibrated on-device Machine Learning model.</string>
+</resources>

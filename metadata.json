@@ -1,0 +1,6 @@
+{
+  "name": "Diabetes Screen",
+  "description": "AI-powered diabetes risk screening assistant using machine learning and educational health insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
